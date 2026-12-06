@@ -1,0 +1,18 @@
+.widget {
+  height: 100%;
+  padding: 8px;
+  overflow: auto;
+}
+
+.widget h2,
+.widget p {
+  margin: 0;
+}
+
+.widget h2 {
+  font-size: 1rem;
+}
+
+.widget p {
+  font-size: 0.875rem;
+}

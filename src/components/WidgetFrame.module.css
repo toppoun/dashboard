@@ -1,0 +1,5 @@
+.frame {
+  position: absolute;
+  overflow: hidden;
+  border-radius: var(--radius);
+}

@@ -1,0 +1,33 @@
+:root {
+  --background: #f5f6f8;
+  --surface: #fff;
+  --text: #222a36;
+  --border: #cbd2db;
+  --accent: #38649b;
+  --accent-surface: #e8f1ff;
+  --grid-line: rgb(53 76 106 / 32%);
+  --radius: 6px;
+
+  color: var(--text);
+  background: var(--background);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
